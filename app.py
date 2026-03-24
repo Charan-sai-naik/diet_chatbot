@@ -75,4 +75,4 @@ def chat(request: ChatRequest):
         "timestamp" : datetime.now(UTC)
 
     })    
-    return {response.content}
+    return {"response": response.content}
